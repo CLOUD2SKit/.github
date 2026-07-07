@@ -1,6 +1,7 @@
 ## Hi there 👋
 
-Welcome to **CLOUD²S Toolkit** — an open-source collection of tools from the **CLOUD²S** research group: **C**loud **L**ifecycle, **O**bservations, **U**nified **D**ynamics & **D**ata-driven **S**imulations.
+Welcome to **CLOUD²S Toolkit** — an open-source collection of tools from the **CLOUD²S** research group: 
+<ins>**C**</ins>loud <ins>**L**</ins>ifecycle, <ins>**O**</ins>bservations, <ins>**U**</ins>nified <ins>**D**</ins>ynamics & <ins>**D**</ins>ata-driven <ins>**S**</ins>imulations.
 
 This organization hosts research-oriented software, workflows, diagnostics, and examples for cloud and precipitation research, combining observations, numerical modeling, atmospheric dynamics, and data-driven simulations.
 
