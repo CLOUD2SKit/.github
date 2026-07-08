@@ -7,8 +7,18 @@ This organization hosts research-oriented software, workflows, diagnostics, and 
 
 Our goal is to support reproducible, collaborative, and extensible research at the intersection of cloud and precipitation physics, atmospheric modeling, and data science.
 
-
 <!--
+
+## License
+
+Source code in this repository is made available for academic, research, and other non-commercial use under the PolyForm Noncommercial License 1.0.0, unless otherwise stated.
+
+Commercial use, including use in commercial products, services, consulting, internal business operations, or revenue-generating applications, is not permitted without prior written permission.
+
+For commercial licensing inquiries, please contact the CLOUD²S Toolkit maintainers.
+
+Documentation, figures, tutorials, and other non-code materials are licensed under CC BY-NC 4.0 unless otherwise stated.
+
 
 **Here are some ideas to get you started:**
 
